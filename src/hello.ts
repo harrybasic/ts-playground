@@ -5,8 +5,8 @@ function greet(name: string, day: number): string {
 const tester = {
     name: "Haris",
     role: "Engineer",
-    yearsOfExperience: 1,5
+    yearsOfExperience: 1.5
 };
 
 console.log(greet(tester.name, 1));
-console.log(greet(`${tester.name} radi kao ${tester.role}`));
+console.log(`${tester.name} radi kao ${tester.role}`);;
